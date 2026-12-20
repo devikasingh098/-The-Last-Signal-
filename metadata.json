@@ -1,0 +1,6 @@
+{
+  "name": "The Last Signal",
+  "description": "A charming, colourful 2D island adventure game about exploration, gentle puzzles, and following mysterious radio signals home.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
