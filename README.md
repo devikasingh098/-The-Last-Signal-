@@ -1,102 +1,157 @@
 # ✦ THE LAST SIGNAL
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/GENRE-SCI--FI%20%7C%20MYSTERY-C9C4E8?style=flat-square](https://img.shields.io/badge/GENRE-SCI--FI%20%7C%20MYSTERY-C9C4E8?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/PLATFORM-WEB-AEC8E8?style=flat-square](https://img.shields.io/badge/PLATFORM-WEB-AEC8E8?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-F1C9B8?style=flat-square](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-F1C9B8?style=flat-square)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/GENRE-SCI--FI%20%7C%20MYSTERY-D8CFF0?style=for-the-badge" alt="Genre: Sci-Fi and Mystery" />
+  <img src="https://img.shields.io/badge/PLATFORM-WEB-F5D9C8?style=for-the-badge" alt="Platform: Web" />
+  <img src="https://img.shields.io/badge/BUILT%20WITH-REACT%20%7C%20TYPESCRIPT-CBDDEB?style=for-the-badge" alt="Built with React and TypeScript" />
+</p>
 
-\<h3 align="center">When the world goes silent, one signal remains.\</h3>
+<h3 align="center">When the world goes silent, one signal remains.</h3>
 
-\<p align="center">
-&#x20; An atmospheric adventure into the unknown.\<br/>
-&#x20; Discover the mystery. Follow the clues. Find the last signal.
-\</p>
+<p align="center">
+  An atmospheric sci-fi adventure about mystery, discovery, and the unknown.
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://the-last-signal-gamely.ai.studio/](https://the-last-signal-gamely.ai.studio/)">
-&#x20;   \<img src="[https://img.shields.io/badge/✦\_PLAY_THE_GAME-Explore_Now-C9C4E8?style=for-the-badge&labelColor=F7F5EF](https://img.shields.io/badge/✦_PLAY_THE_GAME-Explore_Now-C9C4E8?style=for-the-badge\&labelColor=F7F5EF)" alt="Play The Last Signal"/>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://the-last-signal-gamely.ai.studio/">
+    <strong>✦ PLAY THE GAME ✦</strong>
+  </a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/devikasingh098/-The-Last-Signal-">
+    VIEW SOURCE CODE
+  </a>
+</p>
 
 ---
 
-## 🌌 About The Game
+## 🌌 About the Project
 
-What if the last signal you received was the only clue left?
+**The Last Signal** is a browser-based sci-fi adventure game built around a simple question:
 
-**The Last Signal** is a mysterious browser-based adventure that explores the ideas of isolation, discovery and the unknown.
+*What would you do if one mysterious signal was the only connection left to the world?*
 
-Step into an unfamiliar world, explore your surroundings and uncover the mystery waiting beyond the final transmission.
+Enter an unfamiliar world where curiosity leads the way. The experience explores themes of isolation, mystery, and discovery through an atmospheric digital adventure.
 
-Every discovery brings you closer to the truth.
+This project brings together creative storytelling and modern web technologies to create an interactive experience that can be accessed directly through a browser.
 
-## ✨ Experience
+## ✨ Project Highlights
 
-| Feature           | Description                                      |
-| ----------------- | ------------------------------------------------ |
-| 🌍 Exploration    | Discover an atmospheric world.                   |
-| 🔎 Mystery        | Uncover hidden details and unanswered questions. |
-| 📖 Storytelling   | Experience a narrative built around curiosity.   |
-| 🎮 Web Experience | Play directly through your browser.              |
+- **Sci-Fi Atmosphere** — A mysterious setting inspired by the unknown.
+- **Interactive Experience** — Explore the game directly through the web.
+- **Story-Driven Concept** — An experience built around curiosity and discovery.
+- **Browser-Based** — No traditional desktop installation required.
+- **Modern Interface** — Developed with a contemporary frontend stack.
 
-## 🎮 Play The Game
+## 🎮 Play Online
 
-\<p align="center">   \<a href="[https://the-last-signal-gamely.ai.studio/](https://the-last-signal-gamely.ai.studio/)">     \<strong>ENTER THE LAST SIGNAL →\</strong>   \</a> \</p>
+<p align="center">
+  <a href="https://the-last-signal-gamely.ai.studio/">
+    <img src="https://img.shields.io/badge/START%20YOUR%20JOURNEY-PLAY%20NOW-D8CFF0?style=for-the-badge&labelColor=F8F5F0" alt="Play The Last Signal" />
+  </a>
+</p>
 
-No traditional installation required. Open the website and explore.
+**Live Website:** https://the-last-signal-gamely.ai.studio/
 
-## 🛠️ Built With
+Open the website and experience The Last Signal.
 
-- Modern web development tools
-- AI-assisted development
-- Browser-based technologies
+## 🛠️ Tech Stack
 
-*Detailed framework and dependency information will be added as the project evolves.*
+| Technology | Purpose |
+|---|---|
+| React 19 | User interface development |
+| TypeScript | Type-safe development |
+| Vite | Development server and build tool |
+| Tailwind CSS 4 | Styling and responsive layouts |
+| Lucide React | Interface icons |
+| Google GenAI SDK | Gemini API integration |
+| Express | Server-side functionality |
+| dotenv | Environment configuration |
 
-## 🚀 Run Locally
+## 💻 Run Locally
+
+Want to explore the source code or run the project on your machine?
+
+### 1. Clone the repository
 
 ```bash
-# Clone the repository
 git clone https://github.com/devikasingh098/-The-Last-Signal-.git
+```
 
-# Navigate to the project
+### 2. Open the project folder
+
+```bash
 cd -The-Last-Signal-
+```
 
-# Install dependencies
+### 3. Install dependencies
+
+```bash
 npm install
+```
 
-# Start the development server
+### 4. Configure environment variables
+
+If the project requires environment variables, copy `.env.example` into a local `.env` file and fill in the required values.
+
+Do not upload private API keys or secrets to GitHub.
+
+### 5. Start the development server
+
+```bash
 npm run dev
 ```
 
-## 🗺️ Roadmap
+Open the local URL displayed in your terminal.
 
-- [x] Initial concept and game development
-- [x] Browser-based experience
-- [x] Initial deployment
-- [ ] Gameplay refinements
-- [ ] Expanded exploration
-- [ ] Additional story elements
+### 6. Create a production build
 
-## 💭 Project Vision
+```bash
+npm run build
+```
 
-The goal of The Last Signal is to create an immersive experience where atmosphere, exploration and storytelling come together.
+## 📁 Project Structure
 
-A small project inspired by the curiosity of the unknown and the stories that remain untold.
+```text
+-The-Last-Signal-
+│
+├── public/          # Static assets
+├── src/             # Application source code
+├── .env.example     # Environment variable template
+├── index.html       # Application entry point
+├── package.json     # Dependencies and scripts
+├── tsconfig.json    # TypeScript configuration
+└── vite.config.ts   # Vite configuration
+```
 
-## 👩‍💻 Created By
+## 🗺️ Future Improvements
+
+- [ ] Further refine the gameplay experience
+- [ ] Expand the game's world and storytelling
+- [ ] Introduce additional interactive elements
+- [ ] Improve visual details and animations
+- [ ] Continue improving the overall user experience
+
+## 🎯 Why I Built This
+
+The Last Signal is an exploration of how technology and storytelling can come together to create something engaging.
+
+I wanted to experiment with building an interactive browser experience, explore modern development tools, and turn a creative concept into a working project.
+
+## 👩‍💻 Creator
 
 **Devika Singh**
 
-Independent project exploring interactive experiences, creative development and AI-assisted game design.
+Created as an independent project exploring web development, interactive experiences, and AI-assisted development.
+
+- GitHub: [@devikasingh098](https://github.com/devikasingh098)
+- Project: [The Last Signal](https://the-last-signal-gamely.ai.studio/)
 
 ---
 
-\<p align="center">
-&#x20; \<strong>✦ THE LAST SIGNAL ✦\</strong>
-&#x20; \<br/>
-&#x20; \<i>Not every signal is meant to be answered.\</i>
-&#x20; \<br/>\<br/>
-&#x20; \<a href="[https://the-last-signal-gamely.ai.studio/](https://the-last-signal-gamely.ai.studio/)">Play the game\</a>
-\</p>
+<p align="center">
+  <strong>✦ THE LAST SIGNAL ✦</strong>
+  <br />
+  <em>Not every signal is meant to be answered.</em>
+  <br /><br />
+  <a href="https://the-last-signal-gamely.ai.studio/">Enter the unknown →</a>
+</p>
